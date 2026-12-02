@@ -174,6 +174,39 @@
       "relatedFaqs": [
         "faq-8"
       ]
+    },
+    {
+      "id": "vid-9",
+      "title": "Introduction to Exponential Functions in the Form f(x)=ab^x - Part 1",
+      "url": "https://youtu.be/PoZoKxJcE1Y",
+      "description": "Introduces f(x) = ab^x: a is the starting value, b is the growth or decay factor, and why b must be positive and not 1.",
+      "category": "evaluating-modeling",
+      "relatedFaqs": [
+        "faq-1",
+        "faq-3",
+        "faq-5"
+      ]
+    },
+    {
+      "id": "vid-10",
+      "title": "Introduction to Exponential Functions in the Form f(x)=ab^x - Part 2",
+      "url": "https://youtu.be/dq42dNbQL-8",
+      "description": "Continues the introduction: reading growth and decay from b, and connecting the table, graph, and equation of f(x) = ab^x.",
+      "category": "evaluating-modeling",
+      "relatedFaqs": [
+        "faq-1",
+        "faq-3"
+      ]
+    },
+    {
+      "id": "vid-11",
+      "title": "Introduction to Exponential Functions in the Form f(x)=ae^(kx) - Part 1",
+      "url": "https://youtu.be/yc-STKPTPTk",
+      "description": "Introduces the number e and exponential functions f(x) = ae^(kx), where k > 0 means growth and k < 0 means decay.",
+      "category": "evaluating-modeling",
+      "relatedFaqs": [
+        "faq-4"
+      ]
     }
   ],
   "apps": [
